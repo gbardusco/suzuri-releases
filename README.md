@@ -1,4 +1,4 @@
-# Suzuri
+# Suzuri: Quarenta e Três Nomes
 
 Ação roguelike de espadas, com câmera isométrica e traço de mangá. Jogo original, ainda em desenvolvimento.
 
