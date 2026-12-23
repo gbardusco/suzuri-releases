@@ -1,4 +1,4 @@
-# Novidades de Tinta e Aço
+# Novidades de Suzuri
 
 ## Próxima versão (em preparação)
 
