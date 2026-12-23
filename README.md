@@ -17,3 +17,7 @@ Veja o [registro de novidades](CHANGELOG.md).
 ## Créditos de terceiros
 
 Fontes Reggae One e Alegreya Sans (SIL Open Font License). Gravações de efeitos sonoros CC0.
+
+## Aviso de versão nova
+
+Ao abrir o menu, o jogo consulta este repositório para saber se há versão nova. Ele não envia dados seus, mas o GitHub vê o endereço IP, como em qualquer acesso.
