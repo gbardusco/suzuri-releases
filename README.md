@@ -1,12 +1,14 @@
+![Suzuri: Quarenta e Três Nomes](logo_suzuri.png)
+
 # Suzuri: Quarenta e Três Nomes
 
 Ação roguelike de espadas, com câmera isométrica e traço de mangá. Jogo original, ainda em desenvolvimento.
 
 ## Baixar
 
-Os instaladores ficam em [Releases](../../releases). **A primeira versão pública está sendo preparada.**
+Os instaladores ficam em [Releases](../../releases/latest). A versão atual é a **0.2.0**.
 
-No Windows, baixe o arquivo `Instalador.exe` e execute. Ele instala só para o seu usuário, sem pedir administrador. O instalador não é assinado, então o Windows pode mostrar um aviso de editor desconhecido.
+No Windows, baixe o arquivo `Suzuri-0.2.0-Windows-Instalador.exe` e execute. Ele instala só para o seu usuário, sem pedir administrador. O instalador não é assinado, então o Windows pode mostrar um aviso de editor desconhecido.
 
 Para atualizar, execute o instalador novo por cima. O seu progresso é mantido.
 
