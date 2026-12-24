@@ -1,5 +1,22 @@
 # Novidades de Suzuri
 
+## 0.5.1
+
+### Novo
+- Segurar a guarda e apertar um botão solta uma técnica: com o ataque leve, a técnica 1; com o forte, a 2; com interagir, a 3; com o frasco, a definitiva. Os botões próprios continuam valendo.
+- Ajuda de mira no controle: o golpe se ajusta um pouco ao inimigo próximo. Dá para desligar nas opções.
+- O esconderijo mostra o caminho: placas, trilha no chão, seta, linha "Próximo" e um aviso na primeira visita.
+- Opção 'Zona morta do analógico', nas telas de controle, com calibração: mostra o repouso do seu controle e sugere um valor.
+
+### Mudou
+- Nos comandos padrão do controle, nenhum golpe usa mais o direcional. Quem tinha remapeado comandos pode continuar com um golpe no direcional.
+- No controle, o gatilho responde mais cedo; o analógico esquerdo começa a andar um pouco depois e chega antes à velocidade máxima. Andar devagar exige empurrar mais.
+- Com a guarda segurada, o frasco não cura: ele solta a definitiva.
+
+### Corrigido
+- Rei não anda mais sozinho quando o analógico do controle, solto, não volta exatamente ao centro.
+- Controles genéricos que não voltam ao centro funcionam desde o primeiro toque.
+
 ## 0.5.0
 
 ### Novo
