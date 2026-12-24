@@ -1,5 +1,24 @@
 # Novidades de Suzuri
 
+## 0.5.0
+
+### Novo
+- Travar mira: botão do meio do mouse ou clique do analógico direito. Quatro cantos marcam o alvo. A roda do mouse, ou um toque lateral no analógico direito, troca de alvo.
+- Golpe forte ao segurar o botão de ataque. O atalho direto de ataque forte continua existindo.
+- Atualização automática no Windows: a partir desta versão, o jogo instalado baixa e instala as novas versões sozinho, sem perguntar, mostrando o andamento, e abre de novo no fim. Só acontece no menu ou no esconderijo, com o progresso salvo antes. Se não conseguir, a versão atual continua funcionando; depois de três falhas, o menu mostra só o aviso com o link.
+- As opções mostram a versão do jogo e a última verificação de atualização.
+- Quem está na 0.4 precisa instalar a 0.5.0 manualmente, uma última vez.
+
+### Mudou
+- Comandos padrão no estilo de Elden Ring.
+  - Teclado e mouse: atacar no botão esquerdo, forte no Shift esquerdo, esquiva no Espaço, guarda no botão direito ou C, técnicas em Q, F e V, interagir em E, suprema em X, frasco em R.
+  - Controle: atacar no RB, forte no RT, esquiva no B, guarda no LB, técnicas no LT, A e direcional para cima, interagir no Y, suprema no direcional para baixo, frasco no X.
+- Quem já tinha remapeado algum comando mantém as teclas antigas; a trava de mira recebe um botão livre. "Restaurar padrões", nas opções, leva ao padrão novo.
+- Salas grandes têm mais inimigos, e o número aumenta um pouco ao avançar na tentativa.
+
+### Corrigido
+- Os inimigos não ficam mais amontoados uns sobre os outros.
+
 ## 0.4.1
 
 ### Mudou
