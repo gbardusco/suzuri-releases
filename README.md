@@ -6,9 +6,9 @@ Ação roguelike de espadas, com câmera isométrica e traço de mangá. Jogo or
 
 ## Baixar
 
-Os instaladores ficam em [Releases](../../releases/latest). A versão atual é a **0.3.0**.
+Os instaladores ficam em [Releases](../../releases/latest). A versão atual é a **0.4.0**.
 
-No Windows, baixe o arquivo `Suzuri-0.3.0-Windows-Instalador.exe` e execute. Ele instala só para o seu usuário, sem pedir administrador. O instalador não é assinado, então o Windows pode mostrar um aviso de editor desconhecido.
+No Windows, baixe o arquivo `Suzuri-0.4.0-Windows-Instalador.exe` e execute. Ele instala só para o seu usuário, sem pedir administrador. O instalador não é assinado, então o Windows pode mostrar um aviso de editor desconhecido.
 
 Para atualizar, execute o instalador novo por cima. O seu progresso é mantido.
 

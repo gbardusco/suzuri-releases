@@ -1,5 +1,20 @@
 # Novidades de Suzuri
 
+## 0.4.0
+
+### Novo
+- Menu de gráficos: modo de tela, resolução, V-Sync, limite de FPS, qualidade, escala de imagem e anti-aliasing.
+- As cinco arenas ficaram bem maiores, com formatos irregulares e cenários refeitos.
+- Inimigos, Tsurane, moradores e o frasco com modelos refeitos.
+
+### Corrigido
+- Se o jogo não conseguir ler o progresso salvo, ele avisa e não grava por cima.
+- Abrir o jogo duas vezes não sobrescreve mais o progresso.
+- Fechar sem ter mudado nada não regrava o progresso.
+- A câmera acompanha Rei no Passo umbral.
+- O tremor dos golpes para quando o jogo está pausado.
+- Rei saca a espada ao começar o treino no Cais.
+
 ## 0.3.0
 
 ### Novo
