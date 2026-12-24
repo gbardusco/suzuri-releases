@@ -1,5 +1,17 @@
 # Novidades de Suzuri
 
+## 0.4.1
+
+### Mudou
+- Ponteiro do mouse novo, maior e claro com contorno escuro, para aparecer sobre qualquer fundo.
+
+### Corrigido
+- O ponteiro só some com o controle em uso e volta ao mexer o mouse, mesmo devagar.
+- Em tela cheia, durante a luta, o ponteiro passa a ficar preso à janela do jogo (não verificado na prática).
+- Um controle ligado com o analógico fora do centro não assume mais sozinho nem troca as teclas mostradas na tela.
+- Na Estação Submersa, as janelas do trem piscam menos, mas ainda não deixaram de piscar por completo. Letreiros, lanternas e o aviso das armadilhas mudam de brilho sem piscar.
+- Nos menus, clicar fora dos botões mantém o item escolhido.
+
 ## 0.4.0
 
 ### Novo
