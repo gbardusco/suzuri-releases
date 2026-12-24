@@ -1,5 +1,17 @@
 # Novidades de Suzuri
 
+## 0.3.0
+
+### Novo
+- O esconderijo virou um lugar para andar, com cinco cenários: Oficina, Cais, Forja, Ateliê de tinta e Santuário.
+- Os moradores aparecem no esconderijo conforme a história avança. Dá para conversar com eles e fazer as melhorias ali.
+- Pertences dos moradores escondidos nos objetos das salas: quebre para encontrar e levar de volta à parede.
+- Idiomas: português, inglês e espanhol, no jogo e no instalador.
+- Nova identidade sonora original: tema próprio em camadas para cada uma das cinco arenas (incluindo duas fases do chefe) e tema próprio para cada tela, com efeitos sonoros gravados em CC0.
+
+### Mudou
+- Se há uma tentativa guardada, o portão do esconderijo agora pergunta: continuar, começar outra ou voltar.
+
 ## 0.2.0
 
 ### Novo
