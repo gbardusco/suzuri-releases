@@ -1,5 +1,18 @@
 # Novidades de Suzuri
 
+## 0.5.7
+
+### Novo
+- Na escolha de melhorias, o guardião de cada uma comenta a que está em foco, se ele já tiver chegado ao esconderijo.
+
+### Mudou
+- A passagem pela porta entre as salas ficou mais leve.
+
+### Corrigido
+- Navegação dos menus com controle: um toque anda um item, nada é pulado em Opções e apertos repetidos do botão contam uma vez.
+- Ao continuar uma tentativa, a sala escolhida na porta mantém o mesmo desenho.
+- Os perigos agora são sorteados para a posição em que cada sala aparece. Uma tentativa guardada na 0.5.6 pode reabrir com outra disposição de perigos; o progresso é mantido.
+
 ## 0.5.6
 
 ### Novo
