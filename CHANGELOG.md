@@ -4,7 +4,6 @@
 
 ### Novo
 - Perigos nas salas do meio: poças de tinta que envenenam e deixam lento, brasas que queimam e, em algumas salas mais adiante na tentativa, fossos com pontes. Valem para Rei e para os inimigos.
-- Os guardiões comentam as seis melhorias mais recentes.
 
 ### Mudou
 - Os inimigos escolhem melhor o caminho ao contornar obstáculos e fossos.
