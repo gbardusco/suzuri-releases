@@ -1,5 +1,13 @@
 # Novidades de Suzuri
 
+## 0.5.5
+
+### Novo
+- Seis melhorias de tentativa com lentidão, veneno e fogo: Lodo de tinta, Fio de peçonha, Corte de brasa, Corte frio, Flor tóxica e Centelha de resposta. O conjunto vai de 12 para 18.
+
+### Corrigido
+- Nomes compridos de selos não passam mais da borda do papel.
+
 ## 0.5.4
 
 ### Mudou
