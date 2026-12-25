@@ -1,5 +1,15 @@
 # Novidades de Suzuri
 
+## 0.5.3
+
+### Novo
+- Opção para ligar ou desligar o guia do esconderijo nas Opções (mantida ao começar um novo jogo).
+
+### Mudou
+- Rua das Lanternas e Beco do Vapor redesenhados com novos contornos recortados e obstáculos agrupados com rotas claras de navegação.
+- Guia do esconderijo redesenhado no visual de tinta e papel do jogo.
+- Melhorias permanentes do esconderijo (Vitalidade, Espírito e Fio) expandidas para até 8 níveis com curva progressiva de custos, preservando o progresso já salvo.
+
 ## 0.5.2
 
 ### Novo
