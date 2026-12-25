@@ -1,5 +1,10 @@
 # Novidades de Suzuri
 
+## 0.5.9
+
+### Corrigido
+- Controles com contato gasto: um aperto não conta mais como vários, no combate e nos menus. A guarda e o golpe carregado não caem mais no meio.
+
 ## 0.5.8
 
 ### Novo
