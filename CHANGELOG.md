@@ -1,5 +1,19 @@
 # Novidades de Suzuri
 
+## 0.5.2
+
+### Novo
+- Inimigos chegam por mais lugares nas salas, com marca no chão, seta quando vêm de fora da tela e som de aviso antes de aparecerem.
+- Animação de volta de Rei ao esconderijo ao terminar uma tentativa: após morrer, a tinta se junta na bancada e refaz Rei; após vencer, Rei entra andando pelo portão. Qualquer botão ou movimento pula a animação.
+
+### Mudou
+- Mercado Fechado redesenhado: contorno com duas enseadas de água, piso em camadas, luz focada na área de luta, barracas em grupos e silhuetas nas bordas.
+
+### Corrigido
+- Os inimigos agora contornam obstáculos e não ficam mais presos entre as barracas nem nas enseadas.
+- A câmera desliza sem saltos junto às bordas e enseadas das arenas.
+- Durante a atualização automática no Windows, o instalador confirma o executável do jogo antes de encerrar o processo em espera.
+
 ## 0.5.1
 
 ### Novo
