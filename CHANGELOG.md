@@ -1,5 +1,10 @@
 # Novidades de Suzuri
 
+## 0.5.4
+
+### Mudou
+- Estação Submersa e Pátio do Cobrador redesenhados com novos contornos recortados e obstáculos navegáveis, fechando a revisão das cinco arenas.
+
 ## 0.5.3
 
 ### Novo
