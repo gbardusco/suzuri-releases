@@ -1,5 +1,11 @@
 # Novidades de Suzuri
 
+## 0.5.8
+
+### Novo
+- Orie, Mestra das Prensas, a primeira subchefe: espera no Beco do Vapor até ser vencida. Luta em duas fases, com música própria e um prêmio melhor.
+- Sons próprios para poças, brasas, pontes e fossos.
+
 ## 0.5.7
 
 ### Novo
