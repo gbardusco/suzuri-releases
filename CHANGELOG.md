@@ -1,5 +1,15 @@
 # Novidades de Suzuri
 
+## 0.6.3
+
+### Novo
+- A história principal começa com uma abertura jogável e inclui a cena do despertar de Rei.
+- Você pode jogar a abertura de novo ou pulá-la e ler um resumo.
+
+### Correções
+- O casaco pendurado ficou mais visível.
+- Fossos junto ao muro não empurram mais Rei para fora da sala.
+
 ## 0.6.2
 
 ### Novo
