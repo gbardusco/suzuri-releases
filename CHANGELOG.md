@@ -1,5 +1,15 @@
 # Novidades de Suzuri
 
+## 0.5.12
+
+### Mudou
+- Os inimigos estão mais rápidos.
+- A Lâmina de aluguel, o Atirador e Tsurane agora dão dash. O dash não causa dano, e o aviso do golpe continua completo depois.
+- Os personagens se movem durante as conversas do esconderijo.
+
+### Corrigido
+- Roupas e capas não abrem mais em tiras em telas rápidas (144 quadros por segundo ou mais).
+
 ## 0.5.11
 
 ### Novo
