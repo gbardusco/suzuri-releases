@@ -1,5 +1,21 @@
 # Novidades de Suzuri
 
+## 0.5.11
+
+### Novo
+- Mini-missão "Válvulas", que pode aparecer no Beco do Vapor e na Estação a partir da segunda tentativa: quebre as três válvulas para poder trocar, uma vez, as opções de melhoria daquela sala.
+- Conversas no esconderijo, com escolhas e a opção "Pular cena".
+
+### Mudou
+- O Mercado foi redesenhado.
+- A stamina demora mais a voltar.
+
+### Corrigido
+- Os braços do Rei agora acompanham os passos no esconderijo.
+
+### Atenção
+- Se você voltar para a 0.5.10 e o jogo salvar, o andamento das conversas se perde e elas podem se repetir. Guarde uma cópia do save antes de voltar de versão.
+
 ## 0.5.10
 
 ### Novo
