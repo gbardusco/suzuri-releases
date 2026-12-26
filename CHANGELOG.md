@@ -1,5 +1,23 @@
 # Novidades de Suzuri
 
+## 0.5.10
+
+### Novo
+- Mini-missão "Chama antiga": a partir da segunda tentativa, algumas salas têm três lanternas apagadas. Passe por elas com o dash para acender; a energia enche e a tentativa rende mais cinzas. Se a sala for limpa antes, a missão se perde, sem punição.
+- Mio tem um pedido para você no esconderijo.
+- Mais controle gráfico: ajustes separados de sombras, brilho das luzes, densidade do cenário e contorno de tinta.
+
+### Mudou
+- Os níveis Baixa, Média e Alta agora mudam a imagem de verdade. Quem usa Baixa ou Média vai notar diferença.
+- O aparo exige mais precisão.
+- Inimigos e projéteis estão mais rápidos.
+- Orie aguenta bem mais e solta o vapor com mais frequência.
+- Segurar o ataque leve não solta mais o golpe forte. O forte tem o próprio botão e, segurado, sai carregado.
+- Algumas falas foram reescritas em linguagem mais direta.
+
+### Corrigido
+- Soltar e apertar a defesa de novo, bem rápido, não perde mais o segundo aperto.
+
 ## 0.5.9
 
 ### Corrigido
