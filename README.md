@@ -32,7 +32,7 @@ Ryzen 5 5600, RTX 2060, 32 GB de memória. Cerca de 180 MB instalados. Memória 
 
 ## Novidades
 
-Veja o [registro de novidades](CHANGELOG.md).
+Veja o [registro de novidades](CHANGELOG.md). O que vem a seguir está no [roadmap](ROADMAP.md).
 
 ## Créditos de terceiros
 

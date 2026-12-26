@@ -1,0 +1,14 @@
+# Roadmap
+
+Este é um plano, sem datas. A ordem e o conteúdo podem mudar.
+
+| Versão | O que está planejado |
+|---|---|
+| 0.6.2 | Um novo subchefe |
+| 0.6.3 | Abertura e história principal |
+| 0.6.4 | Desafios de sala (horda, tempo, inimigos fortalecidos) e encontros mais variados |
+| 0.6.5 | Segunda área |
+| 0.7 | Terceira área, técnicas a aprender, árvore de habilidades e treino ajustável por arma |
+| 0.8 | Quarta área, melhorias e versões secretas das armas |
+
+O que já saiu está no [registro de novidades](CHANGELOG.md).
