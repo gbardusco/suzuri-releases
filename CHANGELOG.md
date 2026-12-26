@@ -1,5 +1,16 @@
 # Novidades de Suzuri
 
+## 0.5.13
+
+### Novo
+- Opção "Suavizar contorno" em Opções > Gráficos (desligado, 2x ou 4x), que limpa a borda do contorno de tinta. Vem desligada; 4x pesa mais em placas simples.
+
+### Mudou
+- A pintura de Rei está mais fácil de ler.
+
+### Corrigido
+- Personagens não entram mais no vão estreito entre dois obstáculos.
+
 ## 0.5.12
 
 ### Mudou
