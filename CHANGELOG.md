@@ -1,5 +1,13 @@
 # Novidades de Suzuri
 
+## 0.6.1
+
+### Novo
+- Arpão: uma segunda arma, com mais alcance que a Eclipse. Segurar o golpe forte arremessa o arpão, que puxa inimigos menores até você. Liberado ao longo da história; a troca é feita no altar do Santuário, no esconderijo.
+
+### Mudou
+- Modelos mais detalhados na Lâmina de aluguel e no Mercado.
+
 ## 0.6.0
 
 ### Mudou
