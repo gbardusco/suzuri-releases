@@ -1,5 +1,11 @@
 # Novidades de Suzuri
 
+## 0.6.2
+
+### Novo
+- Novo subchefe no Beco do Vapor. Ele pode aparecer depois que você vencer a primeira subchefe.
+- O número da versão e da build aparece no menu, na pausa e em Opções.
+
 ## 0.6.1
 
 ### Novo
