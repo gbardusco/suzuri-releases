@@ -1,5 +1,11 @@
 # Novidades de Suzuri
 
+## 0.6.0
+
+### Mudou
+- **O jogo está bem mais difícil.** Inimigos causam 25% mais dano, atacam com intervalos menores e em maior número ao mesmo tempo. Bloquear protege menos. Armadilhas e válvulas machucam mais.
+- Cada frasco cura menos.
+
 ## 0.5.13
 
 ### Novo
