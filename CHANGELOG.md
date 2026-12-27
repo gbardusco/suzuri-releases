@@ -1,5 +1,18 @@
 # Novidades de Suzuri
 
+## 0.6.6
+
+### Novo
+- O Santuário ganhou várias salas, e os moradores voltam para elas conforme os pertences são devolvidos.
+- 14 pertences novos para procurar, alguns escondidos nas salas de combate.
+- Cais: um morador pode oferecer peixe, que ajuda nas primeiras salas da próxima tentativa.
+- Marcos que premiam quem devolve os pertences.
+- Uma cena explica por que procurar os pertences.
+
+### Mudou
+- Os pertences não aparecem mais todos de uma vez: cada tentativa traz até dois, alguns só em certas salas, desafios ou chefes menores. O mapa de Goro mostra onde procurar.
+- A parede dos nomes mostra os marcos alcançados e o próximo.
+
 ## 0.6.5
 
 ### Novo
