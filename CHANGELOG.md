@@ -1,5 +1,21 @@
 # Novidades de Suzuri
 
+## 0.6.5
+
+### Novo
+- A abertura foi reescrita, e a história é contada de forma mais clara, com câmera próxima e personagens com mais voz.
+- 22 selos novos, em três raridades.
+- Os desafios de sala explicam o que são e o que se arrisca.
+
+### Mudou
+- Espada mais enxuta: sequência de três golpes, golpe forte e carregado, esquiva, defesa com contra-ataque, execução e Passo umbral. Saem Corte minguante, Colapso, as marcas e o Eclipse total, também no arpão.
+- Aparar ficou mais fácil, o golpe carregado mais fraco e o dinheiro da tentativa mais escasso.
+- Janelas da abertura, falas e avisos em tinta e pincelada.
+
+### Correções
+- Depois de derrotar um chefe, o que sobrou da luta não derruba mais Rei.
+- Fechar o jogo na sala do mercador agora volta a ela, com as compras.
+
 ## 0.6.4
 
 ### Novo
