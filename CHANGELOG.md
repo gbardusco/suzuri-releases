@@ -1,5 +1,21 @@
 # Novidades de Suzuri
 
+## 0.6.4
+
+### Novo
+- Esconderijo redesenhado em duas áreas, em vez de cinco. Na Armaria, a base da arma em uso fica marcada.
+- Dinheiro durante a tentativa e um mercador numa sala própria, entre as salas: converse, compre e siga pela porta.
+- Selos com preço: um efeito forte com uma desvantagem, confirmado apertando duas vezes.
+- Dois desafios opcionais de sala: Cobrança e Toque de recolher.
+
+### Mudou
+- A abertura mostra o objetivo e um marcador na tela e passa a fazer parte do treino: não dá mais para pular nem há opção no menu. Se você sair no meio, ela recomeça.
+- HUD redesenhado em tinta, com menos texto; as combinações de botões ficam na pausa.
+- O jogo e o instalador têm ícone próprio.
+
+### Atenção
+- Se voltar para a 0.6.3, uma tentativa em andamento com dinheiro ou selo com preço é perdida. Cinzas e progresso ficam.
+
 ## 0.6.3
 
 ### Novo
