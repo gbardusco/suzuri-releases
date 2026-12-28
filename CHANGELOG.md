@@ -1,5 +1,15 @@
 # Novidades de Suzuri
 
+## 0.6.7
+
+### Novo
+- Três inimigos novos nas salas: o Foguista, que espalha brasas pelo chão; o Vigia, que soa o apito para chamar reforços se não for interrompido; e o Agarrador, que prende Rei e o arremessa.
+- Variantes elite dos inimigos comuns, mais resistentes e marcadas em dourado.
+- Novos golpes para Tsurane, Orie e Gonda, incluindo uma sala de oficina para Orie.
+
+### Mudou
+- As ondas das salas agora são montadas por pontos e trazem estreias graduais conforme o avanço da tentativa.
+
 ## 0.6.6
 
 ### Novo
