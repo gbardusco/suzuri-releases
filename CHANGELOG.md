@@ -1,5 +1,19 @@
 # Novidades de Suzuri
 
+## 0.6.8
+
+### Novo
+- Nova arma: **lampião de corrente**, com o golpe **Giro de tempestade** e **7 selos exclusivos**.
+- Segunda área jogável: **as Docas**, com 10 plantas novas e ciclo de **maré** nas salas.
+- Cinco inimigos próprios das Docas: Arpoador, Barrileiro, Mergulhador, Redeiro e Rato do canal.
+- Novos chefes das Docas: **Hachiro** e **Kinue**.
+
+### Mudou
+- A seleção de selos agora filtra pela arma equipada.
+
+### Atenção
+- Voltar à 0.6.7 descarta uma tentativa em andamento de 12 salas (Docas) e troca o Lampião selecionado no altar para o Arpão; o restante do progresso permanece intacto.
+
 ## 0.6.7
 
 ### Novo
