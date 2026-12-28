@@ -1,5 +1,20 @@
 # Novidades de Suzuri
 
+## 0.6.9
+
+### Novo
+- Novo golpe no arpão: **Avanço perfurante**.
+- **7 selos exclusivos** para o arpão.
+
+### Mudou
+- A seleção de selos agora filtra pela arma equipada.
+
+### Correções
+- Corrigido o piloto automático sem checkpoint.
+
+### Atenção
+- Voltar à 0.6.8 com uma tentativa salva usando os novos selos do arpão pode descartar a tentativa em andamento; o restante do progresso permanece intacto.
+
 ## 0.6.8
 
 ### Novo
