@@ -1,5 +1,13 @@
 # Novidades de Suzuri
 
+## 0.8.1
+
+### Correções
+- Corrigida a validação de `last_room` ao carregar o progresso nas regiões 2 a 4 (Docas, Linha Velha e Alto do Hagane).
+
+### Atenção
+- Voltar à 0.8.0 após jogar nas regiões 2 a 4 pode rejeitar o identificador da última sala ao reabrir o jogo.
+
 ## 0.8.0
 
 ### Novo
