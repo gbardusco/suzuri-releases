@@ -1,4 +1,19 @@
-# Novidades de Suzuri
+﻿# Novidades de Suzuri
+
+## 0.7.0
+
+### Novo
+- Nova arma: **escudo de bronze**, com **Investida de bronze** e **7 selos exclusivos**.
+- Aquisição de técnicas, **árvore de habilidades de 3 ramos** e **treino livre** configurável por arma no esconderijo.
+- Terceira área jogável: **Linha Velha**, com mecânica de **luz e escuridão**, cinco inimigos próprios e o chefe **Ushio, o Carcereiro**.
+- Revisão narrativa com 5 cenas de relação/guia e **bônus de vínculo**.
+
+### Correções
+- Corrigida a formatação `<color>` nos selos com preço.
+- Silenciamento padrão dos testes automatizados.
+
+### Atenção
+- Voltar à 0.6.9 com uma tentativa em andamento na rota de 19 salas, com o escudo de bronze ou com os novos selos pode descartar a tentativa; o restante do progresso permanece intacto.
 
 ## 0.6.9
 
