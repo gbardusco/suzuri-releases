@@ -4,6 +4,6 @@ Este é um plano, sem datas. A ordem e o conteúdo podem mudar.
 
 | Versão | O que está planejado |
 |---|---|
-| 0.8 | Quarta área, melhorias, versões secretas das armas e uma nova arma: par de leques |
+| 0.9 | Vitórias finais, conclusão da história e desafios avançados |
 
 O que já saiu está no [registro de novidades](CHANGELOG.md).

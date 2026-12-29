@@ -1,4 +1,15 @@
-﻿# Novidades de Suzuri
+# Novidades de Suzuri
+
+## 0.8.0
+
+### Novo
+- Nova arma: **par de leques**, com **Redemoinho**, **Rajada cortante** e **7 selos exclusivos**.
+- **Melhorias de arma** (níveis `0..3`) e **5 versões secretas** na forja.
+- Quarta área jogável: **Alto do Hagane**, com mecânica de **vento**, cinco inimigos próprios e a subchefe **Tsubame, a Caçadora**.
+- Caminho ampliado até **26 salas**.
+
+### Atenção
+- Voltar à 0.7.0 com uma tentativa em andamento na rota de 26 salas, com o par de leques ou com os novos selos pode descartar a tentativa; o restante do progresso permanece intacto.
 
 ## 0.7.0
 
