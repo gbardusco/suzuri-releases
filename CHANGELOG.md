@@ -1,5 +1,11 @@
 # Novidades de Suzuri
 
+## 0.9.0
+
+### Novo
+- Há novos pertences para recuperar pela cidade.
+- Uma nova perseguição opcional pode aparecer nas descidas, com prêmio para quem alcançar.
+
 ## 0.8.8
 
 ### Novo
