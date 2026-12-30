@@ -1,5 +1,20 @@
 # Novidades de Suzuri
 
+## 0.8.2
+
+### Novo
+- **Árvore de habilidades** ampliada para **16 habilidades**, com tela redesenhada.
+- **Atalhos no Treino Livre** para agilizar a configuração.
+- **Aviso de cinzas** após a morte.
+
+### Mudou
+- A **mira** agora acompanha o movimento quando se joga só no teclado.
+- O jogo **pausa** automaticamente ao perder o foco durante a luta.
+
+### Correções
+- Salvamento mais seguro, com **cópias de reserva** e validação reforçada.
+- A recompensa de subchefe agora é paga **uma vez por encontro**.
+
 ## 0.8.1
 
 ### Correções
