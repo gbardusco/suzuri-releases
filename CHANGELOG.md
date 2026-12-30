@@ -1,5 +1,19 @@
 # Novidades de Suzuri
 
+## 0.8.4
+
+### Novo
+- Os subchefes têm falas de reencontro durante as lutas.
+- O mapa de Goro fica no Pátio. Ao voltar para casa, o placar mostra o progresso.
+- O portão exibe uma frase sobre o objetivo, que pode ser desligada nas opções.
+
+### Mudou
+- O retorno de chefes e a curva de vida foram ajustados para as rotas mais longas.
+
+### Correções
+- O jogo não trava mais por um instante ao salvar em HD.
+- Um save antigo não substitui mais o progresso atual quando só restam as cópias de segurança.
+
 ## 0.8.3
 
 ### Correções
