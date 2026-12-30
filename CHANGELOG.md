@@ -1,5 +1,11 @@
 # Novidades de Suzuri
 
+## 0.8.3
+
+### Correções
+- Corrigidos atordoamento, moedas e cargas do Sapador.
+- Corrigidos sons de golpe do escudo e dos leques e efeitos visuais de combate.
+
 ## 0.8.2
 
 ### Novo
