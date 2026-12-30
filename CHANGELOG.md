@@ -1,5 +1,15 @@
 # Novidades de Suzuri
 
+## 0.8.6
+
+### Novo
+- Um painel com Selos, Mapa e Pertences abre com Tab, no teclado, ou Select, no controle.
+- Chegar a uma sala pela primeira vez rende cinzas.
+
+### Mudou
+- A lista de Selos agora é dividida em páginas.
+- O mapa de Goro foi redesenhado.
+
 ## 0.8.5
 
 ### Mudou
