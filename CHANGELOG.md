@@ -1,5 +1,18 @@
 # Novidades de Suzuri
 
+## 0.9.1
+
+### Mudou
+- No controle, A e Y trocaram de função: agora A interage e Y solta a segunda técnica da arma. Se você já tinha remapeado algum botão do controle, tudo fica como estava; "Restaurar padrões" leva ao novo mapa.
+- Esc, B e "Pular cena" saem das conversas. Nas opcionais, dá para sair sem escolher.
+
+### Corrigido
+- No Santuário, o Lampião, o Escudo e os Leques agora aparecem nos suportes. A marca no chão mostra qual das cinco armas está em uso.
+
+### Atenção
+- Se depois de jogar a 0.9.1 você voltar para uma versão antiga, perde o avanço novo da história.
+
+
 ## 0.9.0
 
 ### Novo
