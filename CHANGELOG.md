@@ -1,5 +1,14 @@
 # Novidades de Suzuri
 
+## 0.8.5
+
+### Mudou
+- Falas, menus e mapa do esconderijo abrem em páginas separadas, sem sobreposição.
+- O mapa de Goro ganhou visual de papel, desenhos das regiões e uma aba de Pertences.
+- A tela de melhorias mostra uma arma por vez, com o nível atual e o próximo.
+- A forja deixou de vender as versões secretas. Quem já possui uma continua com ela.
+- O treino agora abre pelo esconderijo.
+
 ## 0.8.4
 
 ### Novo
