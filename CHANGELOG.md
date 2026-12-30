@@ -1,5 +1,15 @@
 # Novidades de Suzuri
 
+## 0.8.8
+
+### Novo
+- A missão das lanternas agora tem história e consequência em três ruas: Mercado, Estação e Beco.
+- Uma rua que você acende continua acesa e traz uma vantagem.
+
+### Mudou
+- As Válvulas ganharam um motivo e uma recompensa que dá para ver.
+- Os cartões de objetivo e os avisos ficaram mais claros.
+
 ## 0.8.7
 
 ### Novo
