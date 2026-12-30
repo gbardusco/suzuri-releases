@@ -1,5 +1,14 @@
 # Novidades de Suzuri
 
+## 0.8.7
+
+### Novo
+- Há conversas novas no esconderijo.
+
+### Mudou
+- As mini-missões das salas (Válvulas e Chama antiga) mostram na tela o que fazer, o progresso e o prêmio, com marcadores dourados sobre cada ponto.
+- As válvulas foram redesenhadas e estão mais fáceis de reconhecer.
+
 ## 0.8.6
 
 ### Novo
