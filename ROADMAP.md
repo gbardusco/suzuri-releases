@@ -2,11 +2,10 @@
 
 Este é um plano, sem datas. A ordem e o conteúdo podem mudar. Para não estragar surpresas, os detalhes da história ficam de fora.
 
-**Versão atual:** 0.9.2
+**Versão atual:** 0.9.3
 
 | Versão | O que está planejado |
 |---|---|
-| 0.9.3 | **Encontros.** Elites com comportamento próprio, combinações de inimigos mais variadas, ondas que crescem ao longo da descida e portas com escolhas de risco e recompensa |
 | 0.9.4 | **Conclusão da história,** com novas lutas e um cenário novo |
 | 0.9.5 | **Desafios avançados.** Descidas opcionais com regras próprias, troca de armas durante a descida e mais um inimigo. Alguns chefes ganham golpes e uma luta mais variada |
 | 0.9.6 | Mais conteúdo para quem concluiu a história |

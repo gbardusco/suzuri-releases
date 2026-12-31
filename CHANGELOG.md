@@ -1,5 +1,30 @@
 # Novidades de Suzuri
 
+## 0.9.3
+
+### Novo
+- Encontros: todas as elites têm golpe próprio, com aviso no chão, e um estandarte que se vê de longe.
+- Há um inimigo novo na Linha Velha, o Marreteiro.
+- Em algumas bifurcações, dá para escolher entre a porta calma (sem elite, com o sorteio normal de selos) e a porta com elite (selo raro garantido).
+- Dá para se soltar do Agarrador apertando a esquiva na hora certa. Quem não escapa é arremessado, de preferência para um perigo próximo.
+
+### Mudou
+- Nas áreas mais adiante, as ondas ficaram maiores e podem misturar inimigos de regiões anteriores, com até três tipos por vez.
+- A Linha Velha e o Alto do Hagane ficaram um pouco mais difíceis.
+- O golpe do Carregador agora fere também os outros inimigos.
+- As execuções das cinco armas ganharam um acabamento novo.
+
+### Corrigido
+- Em alguns casos, as técnicas do Arpão e do Escudo devolviam um pouco de energia ao quebrar objetos depois do golpe.
+- Se o visual de um personagem falhar, a luta continua.
+- Um morador podia continuar aparecendo, parado, nas outras áreas.
+
+### Problemas conhecidos
+- Podem ocorrer travadinhas curtas e raras, já presentes na versão anterior.
+
+### Atenção
+- Se você reinstalar a 0.9.2 à mão depois de jogar a 0.9.3, pode perder a descida em andamento. As cinzas e o progresso ficam, e o Marreteiro volta a contar como não visto.
+
 ## 0.9.2
 
 ### Novo
