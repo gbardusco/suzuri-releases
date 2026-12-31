@@ -34,6 +34,10 @@ Ryzen 5 5600, RTX 2060, 32 GB de memória. Cerca de 180 MB instalados. Memória 
 
 Veja o [registro de novidades](CHANGELOG.md). O que vem a seguir está no [roadmap](ROADMAP.md).
 
+## Uso de IA
+
+Suzuri é um projeto pessoal, feito com ajuda de IA na programação, nos modelos 3D, nos textos, nas traduções e nos testes. A direção, as decisões e a aprovação do que entra no jogo são de Gustavo. Os efeitos sonoros usam gravações de licença livre (CC0).
+
 ## Créditos de terceiros
 
 Fontes Reggae One e Alegreya Sans (SIL Open Font License). Gravações de efeitos sonoros CC0.
