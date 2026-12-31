@@ -1,5 +1,24 @@
 # Novidades de Suzuri
 
+## 0.9.4
+
+### Novo
+- A conclusão da história, com novas lutas, um cenário novo e créditos.
+- Um golpe novo, o golpe com nome, na reta final.
+- Depois do fim, as descidas continuam, com qualquer arma.
+
+### Mudou
+- Na primeira gravação, o jogo guarda ao lado do seu save uma cópia do anterior, com o final `.antes-0.9.4`.
+
+### Problemas conhecidos
+- Podem ocorrer travadinhas curtas e raras.
+
+### Atenção
+- Se depois de jogar a 0.9.4 você voltar para uma versão antiga, pode perder o avanço novo da história.
+
+### Não testado
+- Nenhuma pessoa testou o golpe novo nem as outras partes novas. Sons e controle físico também não foram testados.
+
 ## 0.9.3
 
 ### Novo
