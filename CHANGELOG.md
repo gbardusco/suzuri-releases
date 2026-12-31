@@ -1,5 +1,24 @@
 # Novidades de Suzuri
 
+## 0.9.2
+
+### Novo
+- Há um inimigo novo na Linha Velha, no lugar de outro.
+- Tsurane ganha golpes novos conforme as suas vitórias.
+- Cada arma tem sua própria execução.
+- No Cais, conheça os moradores e receba um selo da casa.
+
+### Mudou
+- Nas Docas, a maré alta fica mais perigosa quanto mais tempo você passa na água.
+- As técnicas das armas não devolvem mais energia com os próprios golpes, e o Escudo espera mais entre um uso e outro.
+
+### Corrigido
+- Os personagens ficaram mais fáceis de enxergar no escuro da Linha Velha.
+- As juntas dos corpos foram corrigidas.
+
+### Atenção
+- Se depois de jogar a 0.9.2 você voltar para uma versão antiga, perde o avanço novo do Cais.
+
 ## 0.9.1.1
 
 ### Corrigido
