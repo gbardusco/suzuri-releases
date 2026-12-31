@@ -1,5 +1,10 @@
 # Novidades de Suzuri
 
+## 0.9.1.1
+
+### Corrigido
+- Os inimigos da Linha Velha e do Alto do Hagane e o mensageiro apareciam quase enterrados no chão. Agora aparecem de corpo inteiro.
+
 ## 0.9.1
 
 ### Mudou
