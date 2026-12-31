@@ -6,7 +6,8 @@ Este é um plano, sem datas. A ordem e o conteúdo podem mudar. Para não estrag
 
 | Versão | O que está planejado |
 |---|---|
-| 0.9.4.1 | **Equilíbrio do combate.** Inimigos de elite mais perigosos, armas ajustadas e grupos de inimigos mais variados |
+| 0.9.4.1 | **Conserto.** Textos que faltavam na última parte do jogo |
+| 0.9.4.2 | **Equilíbrio do combate.** Inimigos de elite mais perigosos, armas ajustadas e grupos de inimigos mais variados |
 | 0.9.5 | **Regiões com mais personalidade.** Cada uma muda mais o jeito de lutar, com encontros fortes no meio do caminho e mais um inimigo. Alguns chefes ganham golpes e uma luta mais variada |
 | 0.9.6 | **Desafios avançados.** Descidas opcionais com regras próprias e troca de armas durante a descida |
 | 0.9.7 | Mais conteúdo para quem concluiu a história |
