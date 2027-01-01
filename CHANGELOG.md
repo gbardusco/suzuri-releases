@@ -1,5 +1,16 @@
 # Novidades de Suzuri
 
+## 0.9.4.1
+
+### Corrigido
+- Textos que faltavam na última parte do jogo agora aparecem.
+
+### Problemas conhecidos
+- Uma fala da casa ainda pode se perder ao pausar ou abrir um painel logo na chegada.
+
+### Não testado
+- Nenhuma pessoa jogou este conserto. Sons e controle físico também não foram testados.
+
 ## 0.9.4
 
 ### Novo
