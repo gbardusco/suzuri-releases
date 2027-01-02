@@ -1,5 +1,22 @@
 # Novidades de Suzuri
 
+## 0.9.4.2
+
+### Mudou
+- Repetir a técnica da arma agora cansa. Golpes comuns fazem a técnica descansar, e algumas melhorias aceleram esse descanso.
+- As elites estão mais pesadas, e os grupos de inimigos ficaram mais variados nas regiões já vencidas.
+- Nas regiões já vencidas, a porta de cura dá vida ou frasco.
+- Há menos frascos nas regiões já vencidas.
+- O Escudo foi ajustado.
+
+### Corrigido
+- Esc agora fecha a banca.
+- Falas e placas corrigidas.
+- A atualização não para mais quando a janela do jogo perde o foco. Isso vale para as atualizações feitas a partir da 0.9.4.2.
+
+### Não testado
+- Nenhuma pessoa jogou esta versão. Som, controle físico e desempenho (FPS) também não foram testados.
+
 ## 0.9.4.1
 
 ### Corrigido
