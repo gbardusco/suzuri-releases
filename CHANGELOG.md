@@ -1,5 +1,22 @@
 # Novidades de Suzuri
 
+## 0.9.4.3
+
+### Mudou
+- Alguns textos antigos foram revistos.
+
+### Corrigido
+- Objetos na mão atravessam bem menos o personagem.
+- O cabo da espada e o do arpão pararam de piscar.
+- Placas que ficavam cobertas agora aparecem.
+- A seta de objetivo não cobre mais o texto das placas.
+- A placa da porta de cura agora considera quando os frascos já estão cheios.
+- O texto do treino do frasco foi corrigido.
+
+### Não testado
+- Nenhuma pessoa jogou esta versão. Som e controle físico também não foram testados.
+- O cabo piscando foi conferido por medida do modelo e capturas paradas.
+
 ## 0.9.4.2
 
 ### Mudou
