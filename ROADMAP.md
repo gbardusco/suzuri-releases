@@ -8,7 +8,7 @@ Este é um plano, sem datas. A ordem e o conteúdo podem mudar. Para não estrag
 |---|---|
 | 0.9.4.3 | **Acabamentos.** Versão pequena, com ajustes e consertos |
 | 0.9.5 | **Regiões com mais personalidade.** Cada uma muda mais o jeito de lutar, com encontros fortes no meio do caminho e mais um inimigo. Alguns chefes ganham golpes e uma luta mais variada |
-| 0.9.6 | **Desafios avançados.** Descidas opcionais com regras próprias e troca de armas durante a descida |
+| 0.9.6 | **Desafios avançados.** Descidas opcionais com regras próprias |
 | 0.9.7 | Mais conteúdo para quem concluiu a história |
 | 0.9.8 | Ajustes finais da série 0.9 |
 | 0.10.x | **Minigames no Santuário.** Conforme as salas abrem e os moradores voltam, novos jogos aparecem, como pesca e cartas. São opcionais e dão itens de coleção, que não mudam o combate. Devem chegar aos poucos, ao longo de mais de uma versão |
